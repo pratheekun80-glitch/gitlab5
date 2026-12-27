@@ -1,1 +1,2 @@
-# gitlab5
+Student management system
+developed using python
